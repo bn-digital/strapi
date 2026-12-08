@@ -47,6 +47,7 @@
   },
   "scripts": {
     "build": "",
+    "test": "node --test",
     "release": "yarn build && yarn npm publish"
   },
   "peerDependencies": {
